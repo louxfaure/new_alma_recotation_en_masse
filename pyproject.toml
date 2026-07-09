@@ -1,0 +1,21 @@
+[project]
+name = "alma-recotation-en-masse"
+version = "0.1.0"
+description = "Permet de modifier la cote de la holding pour un lot d'exemplaire"
+authors = [
+    {name = "FAURE Alexandre",email = "alexandre.faure@u-bordeaux-montaigne.fr"}
+]
+readme = "README.md"
+requires-python = "^3.10"
+dependencies = [
+    "requests (>=2.34.2,<3.0.0)",
+    "chardet (>=7.4.3,<8.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.poetry.scripts]
+run-recotation = "alma_recotation_en_masse.main:main"
